@@ -1,3 +1,4 @@
+# Each package also needs a copy of the root .npmrc: npm reads only the nearest package's.
 packages:
   - backend
   - frontend
