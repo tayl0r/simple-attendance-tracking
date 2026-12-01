@@ -9,5 +9,5 @@ minimumReleaseAge: 10080
 allowBuilds:
   esbuild: false
 
-# Prevents ERR_PNPM_ABORTED_REMOVE_MODULES_DIR_NO_TTY on non-TTY installs (CI, Docker) after a node_modules layout change.
+# Prevents ERR_PNPM_ABORTED_REMOVE_MODULES_DIR_NO_TTY when an agent or script runs pnpm install without a TTY after a node_modules layout change (pnpm already skips the prompt when CI is set).
 confirmModulesPurge: false
