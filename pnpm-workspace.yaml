@@ -9,5 +9,5 @@ minimumReleaseAge: 10080
 allowBuilds:
   esbuild: false
 
-# Prevents ERR_PNPM_ABORTED_REMOVE_MODULES_DIR_NO_TTY when an agent or script runs pnpm install without a TTY after a node_modules layout change (pnpm already skips the prompt when CI is set).
+# Without a TTY (agents, scripts) the purge prompt aborts with ERR_PNPM_ABORTED_REMOVE_MODULES_DIR_NO_TTY; CI already skips it.
 confirmModulesPurge: false
