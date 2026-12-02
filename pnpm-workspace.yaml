@@ -1,3 +1,4 @@
+# Each package also needs a copy of the root .npmrc: npm reads only the nearest package's.
 packages:
   - backend
   - frontend
@@ -8,3 +9,6 @@ minimumReleaseAge: 10080
 # false: skip esbuild's postinstall (only a launcher optimization) without pnpm 11 failing with ERR_PNPM_IGNORED_BUILDS.
 allowBuilds:
   esbuild: false
+
+# Without a TTY (agents, scripts) the purge prompt aborts with ERR_PNPM_ABORTED_REMOVE_MODULES_DIR_NO_TTY; CI already skips it.
+confirmModulesPurge: false
