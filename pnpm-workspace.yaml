@@ -1,10 +1,14 @@
-# Each package also needs a copy of the root .npmrc: npm reads only the nearest package's.
+# Each package also needs a copy of the root .npmrc and package.json's engines.npm: npm reads only the nearest package's.
 packages:
   - backend
   - frontend
 
 # 7 days, in minutes: vps's DEPLOY.md (tayl0r/vps) § Dependency cooldown.
 minimumReleaseAge: 10080
+
+# Sentry 10 needs api <1.10; without this, adding a package that allows 1.10 (prom-client, say) silently adds a second copy. Drop it with Sentry 11.
+overrides:
+  "@opentelemetry/api": 1.9.1
 
 # false: skip esbuild's postinstall (only a launcher optimization) without pnpm 11 failing with ERR_PNPM_IGNORED_BUILDS.
 allowBuilds:

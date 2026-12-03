@@ -2,6 +2,9 @@
   "name": "attendance-backend",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "npm": ">=11.10.0"
+  },
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc -p tsconfig.build.json",
@@ -9,16 +12,16 @@
     "test": "tsc && vitest run"
   },
   "dependencies": {
-    "@fastify/static": "^10",
-    "@sentry/node": "^10.62.0",
-    "fastify": "^5",
-    "pg": "^8"
+    "@fastify/static": "^10.1.12",
+    "@sentry/node": "^10.78.0",
+    "fastify": "^5.12.8",
+    "pg": "^8.23.1"
   },
   "devDependencies": {
-    "@types/node": "^22",
-    "@types/pg": "^8",
-    "tsx": "^4",
-    "typescript": "^5",
-    "vitest": "^4"
+    "@types/node": "^22.20.7",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
   }
 }
