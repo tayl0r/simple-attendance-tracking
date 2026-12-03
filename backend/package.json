@@ -2,6 +2,9 @@
   "name": "attendance-backend",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "npm": ">=11.10.0"
+  },
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc -p tsconfig.build.json",

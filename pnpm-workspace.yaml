@@ -1,4 +1,4 @@
-# Each package also needs a copy of the root .npmrc: npm reads only the nearest package's.
+# Each package also needs a copy of the root .npmrc and package.json's engines.npm: npm reads only the nearest package's.
 packages:
   - backend
   - frontend
