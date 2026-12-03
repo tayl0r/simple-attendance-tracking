@@ -6,6 +6,10 @@ packages:
 # 7 days, in minutes: vps's DEPLOY.md (tayl0r/vps) § Dependency cooldown.
 minimumReleaseAge: 10080
 
+# Sentry 10.78's OpenTelemetry tree needs api <1.10 (vps DEPLOY.md § Error Tracking); drop it once the SDK allows 1.10.
+overrides:
+  "@opentelemetry/api": 1.9.1
+
 # false: skip esbuild's postinstall (only a launcher optimization) without pnpm 11 failing with ERR_PNPM_IGNORED_BUILDS.
 allowBuilds:
   esbuild: false
